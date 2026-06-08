@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alpa Doner — QR меню</title>
+<meta name="description" content="QR меню Alpa Doner: донеры, пицца, закуски, напитки. Заказ через WhatsApp." />
+<style>
+:root{--bg:#090909;--card:#161616;--card2:#202020;--text:#fff;--muted:#b8b8b8;--yellow:#ffd21f;--red:#e51b23;--green:#21c063;--line:#2a2a2a;--shadow:0 18px 45px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 20% 0,#2a1717 0,#0b0b0b 34%,#050505 100%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;padding-bottom:96px}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,100%);margin:0 auto;padding:0 16px}.hero{position:relative;overflow:hidden;padding:24px 0 18px;border-bottom:1px solid rgba(255,255,255,.08)}.hero:before{content:"";position:absolute;inset:-120px -80px auto auto;width:330px;height:330px;background:radial-gradient(circle,var(--red),transparent 65%);opacity:.25}.hero-inner{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}.logo{width:108px;height:108px;border-radius:28px;background:#fff;padding:8px;box-shadow:var(--shadow);object-fit:contain}.kicker{display:inline-flex;gap:8px;align-items:center;background:rgba(255,210,31,.12);border:1px solid rgba(255,210,31,.25);color:var(--yellow);border-radius:999px;padding:7px 11px;font-size:13px;font-weight:700}.h1{font-size:34px;line-height:1;margin:10px 0 6px;font-weight:950;letter-spacing:-.8px}.sub{color:var(--muted);margin:0 0 14px;font-size:15px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:16px;padding:12px 14px;font-weight:850;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.15s}.btn:active{transform:scale(.98)}.btn-primary{background:linear-gradient(135deg,var(--yellow),#ffab00);color:#111}.btn-wa{background:var(--green);color:#fff}.btn-dark{background:#222;color:#fff;border:1px solid #333}.tabs{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);padding:10px 0}.tab-scroll{display:flex;gap:8px;overflow:auto;padding-bottom:2px}.tab{white-space:nowrap;border:1px solid #2c2c2c;background:#151515;color:#fff;border-radius:999px;padding:10px 13px;font-weight:800;font-size:14px}.tab:hover,.tab.active{background:var(--yellow);color:#111;border-color:var(--yellow)}section{padding:24px 0 4px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:0 0 12px}.section-title h2{font-size:25px;margin:0;font-weight:950}.section-title p{margin:0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(180deg,#1b1b1b,#111);border:1px solid rgba(255,255,255,.08);border-radius:22px;overflow:hidden;box-shadow:0 12px 28px rgba(0,0,0,.22);display:flex;flex-direction:column;min-height:100%}.photo{height:154px;background:#222;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:.25s}.card:hover .photo img{transform:scale(1.04)}.no-photo{height:154px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#242424,#111);font-size:54px}.badge{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);padding:6px 9px;border-radius:999px;font-size:12px;font-weight:850}.body{padding:13px;display:flex;flex-direction:column;gap:10px;flex:1}.name{font-size:16px;font-weight:950;line-height:1.15}.desc{font-size:12.5px;color:var(--muted);line-height:1.35;min-height:17px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.price{font-size:19px;font-weight:950;color:var(--yellow)}.add{background:#fff;color:#111;border-radius:13px;padding:10px 12px;font-weight:950}.quick{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.quick .card .photo,.quick .no-photo{height:118px}.cart-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(13,13,13,.94);backdrop-filter:blur(18px);border-top:1px solid rgba(255,255,255,.1);padding:10px 0}.cart-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.cart-info{font-weight:950}.cart-info span{color:var(--yellow)}.modal{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:50;display:none;align-items:end}.modal.show{display:flex}.panel{width:min(760px,100%);margin:0 auto;background:#111;border:1px solid #2b2b2b;border-radius:26px 26px 0 0;box-shadow:0 -20px 50px rgba(0,0,0,.45);max-height:88vh;overflow:auto}.panel-head{position:sticky;top:0;background:#111;border-bottom:1px solid #242424;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:2}.panel-head h3{margin:0;font-size:20px}.x{width:38px;height:38px;border-radius:50%;border:1px solid #333;background:#202020;color:#fff;font-size:22px}.panel-body{padding:16px}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid #242424}.cart-name{font-weight:900}.cart-meta{color:var(--muted);font-size:12px;margin-top:4px}.qty{display:flex;align-items:center;gap:8px}.qty button{width:32px;height:32px;border-radius:10px;border:0;background:#2a2a2a;color:#fff;font-size:18px}.total{display:flex;justify-content:space-between;font-size:22px;font-weight:950;margin:18px 0}.form{display:grid;gap:10px}.form input,.form textarea,.form select{width:100%;border:1px solid #333;background:#1b1b1b;color:#fff;border-radius:14px;padding:13px;font:inherit}.option-box{background:#181818;border:1px solid #2d2d2d;border-radius:18px;padding:12px;margin:10px 0}.option-box h4{margin:0 0 8px}.check{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #292929}.check:first-of-type{border-top:0}.check input{width:20px;height:20px}.footer{color:var(--muted);padding:30px 0;text-align:center;font-size:13px}.empty{color:var(--muted);text-align:center;padding:30px 0}.notice{background:rgba(255,210,31,.1);border:1px solid rgba(255,210,31,.22);border-radius:18px;padding:12px;color:#ffe37a;font-size:13px;margin-top:12px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.quick{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.wrap{padding:0 12px}.hero-inner{grid-template-columns:84px 1fr}.logo{width:82px;height:82px;border-radius:22px}.h1{font-size:27px}.sub{font-size:13px}.grid,.quick{grid-template-columns:repeat(2,1fr);gap:11px}.photo,.no-photo{height:132px}.card{border-radius:18px}.name{font-size:14.5px}.body{padding:11px}.price{font-size:16px}.btn{padding:11px 12px}.cart-inner{align-items:stretch}.cart-inner .btn{min-width:142px}.section-title h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <img class="logo" src="assets/logo.png" alt="Alpa Doner logo">
+    <div>
+      <div class="kicker">QR меню • заказ через WhatsApp</div>
+      <h1 class="h1">ALPA DONER</h1>
+      <p class="sub">Донеры, пицца, закуски, соусы и напитки. Выберите блюда — заказ автоматически уйдет в WhatsApp.</p>
+      <div class="hero-actions">
+        <a class="btn btn-wa" href="https://wa.me/77066861679" target="_blank">📱 WhatsApp</a>
+        <button class="btn btn-primary" onclick="openCart()">🛒 Корзина</button>
+      </div>
+    </div>
+  </div>
+</header>
+<nav class="tabs"><div class="wrap tab-scroll" id="tabs"></div></nav>
+<main class="wrap" id="menu"></main>
+<footer class="footer wrap">© Alpa Doner · WhatsApp: +7 706 686 16 79</footer>
+
+<div class="cart-bar"><div class="wrap cart-inner"><div class="cart-info">🛒 <span id="barCount">0</span> поз. · <span id="barTotal">0 ₸</span></div><button class="btn btn-primary" onclick="openCart()">Оформить</button></div></div>
+<div class="modal" id="modal" onclick="backdropClose(event)"><div class="panel"><div class="panel-head"><h3 id="modalTitle">Корзина</h3><button class="x" onclick="closeModal()">×</button></div><div class="panel-body" id="modalBody"></div></div></div>
+<script>
+const phone='77066861679';
+const donerAddons=[{name:'Сыр',price:200},{name:'Чипсы',price:200},{name:'Лук',price:100},{name:'Острый перчик',price:100}];
+const categories=[
+ {id:'hits',title:'🔥 Хиты продаж',sub:'Самые популярные позиции',quick:true,items:[
+  {name:'Донер куриный',price:1200,img:'doner_chicken.webp',desc:'Классический донер',type:'doner'},
+  {name:'Донер жареный',price:1500,img:'doner_fried.webp',desc:'Хрустящий жареный донер',type:'doner'},
+  {name:'Пицца Пепперони',price:2250,img:'pizza_pepperoni.webp',desc:'Пицца 30 см'},
+  {name:'Чикен 14 шт',price:3450,img:'chicken.webp',desc:'Выбор остроты',type:'spicy'},
+  {name:'Айран по-турецки 300 г',price:300,img:'ayran.webp',desc:'К донеру'}
+ ]},
+ {id:'doner',title:'🌯 Донеры',sub:'Можно добавить сыр, чипсы, лук, острый перчик',items:[
+  {name:'Донер куриный',price:1200,img:'doner_chicken.webp',desc:'Куриный донер',type:'doner'},
+  {name:'Донер говяжий',price:1400,img:'doner_beef.webp',desc:'Говяжий донер',type:'doner'},
+  {name:'Донер ассорти',price:1300,img:'doner_assorti.webp',desc:'Ассорти',type:'doner'},
+  {name:'Донер жареный',price:1500,img:'doner_fried.webp',desc:'Жареный донер',type:'doner'}
+ ]},
+ {id:'snacks',title:'🍟 Закуски',sub:'Фри, дольки, наггетсы, чикен',items:[
+  {name:'Фри',price:500,img:'fries.webp',desc:'Картофель фри'},
+  {name:'Дольки',price:500,img:'wedges.webp',desc:'Картофельные дольки'},
+  {name:'Чикен 7 шт',price:1850,img:'chicken.webp',desc:'Острый / средний',type:'spicy'},
+  {name:'Чикен 14 шт',price:3450,img:'chicken.webp',desc:'Острый / средний',type:'spicy'},
+  {name:'Наггетсы 7 шт',price:850,img:'nuggets.webp',desc:'7 штук'},
+  {name:'Наггетсы 14 шт',price:1550,img:'nuggets.webp',desc:'14 штук'}
+ ]},
+ {id:'pizza',title:'🍕 Пицца',sub:'Пицца 30 см',items:[
+  {name:'Пицца Маргарита',price:1950,img:'pizza_margarita.webp',desc:'30 см'},
+  {name:'Пицца Пепперони',price:2250,img:'pizza_pepperoni.webp',desc:'30 см'},
+  {name:'Пицца Болоньезе',price:2550,img:'pizza_4season.webp',desc:'30 см'},
+  {name:'Пицца 4 сезона',price:2750,img:'pizza_bolognese.webp',desc:'30 см'}
+ ]},
+ {id:'sauces',title:'🥫 Соусы',sub:'Отдельные соусы',items:[
+  {name:'Сырный соус',price:150,img:'sauce_cheese.webp',desc:'25 г'},
+  {name:'Томатный соус',price:150,img:'sauce_tomato.webp',desc:'25 г'},
+  {name:'Белый чесночный соус',price:150,emoji:'🧄',desc:'25 г'},
+  {name:'Лаваш 1 шт',price:100,emoji:'🫓',desc:'Дополнительно'},
+  {name:'Острый перчик',price:50,img:'pepper.webp',desc:'Отдельно'}
+ ]},
+ {id:'drinks',title:'🥤 Напитки',sub:'Холодные напитки',items:[
+  {name:'Coca-Cola 0,5 л',price:550,img:'coca_05.webp',desc:'0,5 л'},
+  {name:'Coca-Cola 1 л',price:700,img:'coca_1.webp',desc:'1 л'},
+  {name:'Fuse Tea 0,5 л',price:550,img:'fuse_05.webp',desc:'0,5 л'},
+  {name:'Fuse Tea 1 л',price:650,img:'fuse_1.webp',desc:'1 л'},
+  {name:'Pepsi 1 л',price:700,emoji:'🥤',desc:'1 л'},
+  {name:'Fanta 1 л',price:700,emoji:'🟠',desc:'1 л'},
+  {name:'Piko Pulpy 1 л',price:800,img:'piko_pulpy.webp',desc:'1 л'},
+  {name:'Вода Bonaqua 1 л',price:350,emoji:'💧',desc:'1 л'},
+  {name:'Gorilla Classic 0,45 л',price:550,img:'gorilla_classic.webp',desc:'0,45 л'},
+  {name:'Gorilla Mango 0,45 л',price:550,img:'gorilla_mango.webp',desc:'0,45 л'},
+  {name:'Zigi-Zagi 0,45 л',price:550,emoji:'⚡',desc:'0,45 л'},
+  {name:'Кинза ж/б 0,33 л',price:500,emoji:'🥫',desc:'0,33 л'},
+  {name:'Сок детский 0,2 л',price:250,img:'kids_juice.webp',desc:'0,2 л'},
+  {name:'Piko т/п 1 л',price:800,emoji:'🧃',desc:'1 л'},
+  {name:'Айран по-турецки 300 г',price:300,img:'ayran.webp',desc:'300 г'}
+ ]},
+ {id:'tea',title:'☕ Karak Tea',sub:'Горячие напитки 300 мл',items:[
+  {name:'Karak Tea Cardamom 300 мл',price:300,emoji:'☕',desc:'Кардамон'},
+  {name:'Karak Tea Masala 300 мл',price:300,img:'karak_masala.webp',desc:'Масала'},
+  {name:'Karak Tea Original 300 мл',price:300,img:'karak_original.webp',desc:'Оригинал'},
+  {name:'Karak Tea Saffron 300 мл',price:300,img:'karak_saffron.webp',desc:'Шафран'},
+  {name:'Mac Tea 3 в 1',price:200,emoji:'☕',desc:'Пакетик'},
+  {name:'Mac Coffee 3 в 1',price:250,emoji:'☕',desc:'Пакетик'}
+ ]},
+ {id:'addons',title:'⭐ Добавить к заказу',sub:'Быстрые допродажи к донеру',quick:true,items:[
+  {name:'Сыр',price:200,emoji:'🧀',desc:'Добавка'},
+  {name:'Чипсы',price:200,emoji:'🥔',desc:'Добавка'},
+  {name:'Острый перчик',price:100,img:'pepper.webp',desc:'Добавка к донеру'},
+  {name:'Лук',price:100,emoji:'🧅',desc:'Добавка'}
+ ]}
+];
+let cart=[];
+const fmt=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₸';
+function render(){
+ document.getElementById('tabs').innerHTML=categories.map(c=>`<a class="tab" href="#${c.id}">${c.title}</a>`).join('');
+ document.getElementById('menu').innerHTML=categories.map(c=>`<section id="${c.id}"><div class="section-title"><div><h2>${c.title}</h2><p>${c.sub||''}</p></div></div><div class="${c.quick?'quick':'grid'}">${c.items.map((it,i)=>card(it,c.id,i)).join('')}</div></section>`).join('');
+ updateBar();
+}
+function card(it,cid,i){let img=it.img?`<div class="photo"><img src="assets/${it.img}" alt="${it.name}"><span class="badge">${it.desc||''}</span></div>`:`<div class="no-photo">${it.emoji||'🍽️'}</div>`;return `<article class="card">${img}<div class="body"><div><div class="name">${it.name}</div><div class="desc">${it.desc||''}</div></div><div class="row"><div class="price">${fmt(it.price)}</div><button class="add" onclick="chooseItem('${cid}',${i})">Выбрать</button></div></div></article>`}
+function getItem(cid,i){return categories.find(c=>c.id===cid).items[i]}
+function chooseItem(cid,i){const it=getItem(cid,i); if(it.type==='doner') return openDoner(it); if(it.type==='spicy') return openSpicy(it); addToCart(it.name,it.price,[])}
+function openDoner(it){
+ document.getElementById('modalTitle').textContent='Выберите добавки';
+ document.getElementById('modalBody').innerHTML=`<div class="cart-line"><div><div class="cart-name">${it.name}</div><div class="cart-meta">База: ${fmt(it.price)}</div></div><div class="price">${fmt(it.price)}</div></div><div class="option-box"><h4>Добавки к донеру</h4>${donerAddons.map((a,idx)=>`<label class="check"><span>${a.name} <b>+${fmt(a.price)}</b></span><input type="checkbox" data-addon="${idx}"></label>`).join('')}</div><button class="btn btn-primary" style="width:100%" onclick='addDoner(${JSON.stringify(it).replace(/'/g,"&#39;")})'>Добавить в корзину</button>`;
+ showModal();
+}
+function addDoner(it){let addons=[...document.querySelectorAll('[data-addon]:checked')].map(x=>donerAddons[+x.dataset.addon]);let price=it.price+addons.reduce((s,a)=>s+a.price,0);addToCart(it.name,price,addons.map(a=>a.name));closeModal()}
+function openSpicy(it){document.getElementById('modalTitle').textContent='Выберите вкус';document.getElementById('modalBody').innerHTML=`<div class="option-box"><h4>${it.name}</h4><label class="check"><span>Средний</span><input type="radio" name="spice" value="Средний" checked></label><label class="check"><span>Острый</span><input type="radio" name="spice" value="Острый"></label></div><button class="btn btn-primary" style="width:100%" onclick='addSpicy(${JSON.stringify(it).replace(/'/g,"&#39;")})'>Добавить за ${fmt(it.price)}</button>`;showModal()}
+function addSpicy(it){let spice=document.querySelector('[name=spice]:checked').value;addToCart(it.name,it.price,[spice]);closeModal()}
+function addToCart(name,price,opts){let key=name+'|'+opts.join(',')+'|'+price;let line=cart.find(x=>x.key===key);if(line) line.qty++; else cart.push({key,name,price,opts,qty:1});updateBar()}
+function changeQty(key,d){let line=cart.find(x=>x.key===key); if(!line)return; line.qty+=d; if(line.qty<=0) cart=cart.filter(x=>x.key!==key); openCart(false); updateBar()}
+function total(){return cart.reduce((s,x)=>s+x.price*x.qty,0)}
+function count(){return cart.reduce((s,x)=>s+x.qty,0)}
+function updateBar(){document.getElementById('barCount').textContent=count();document.getElementById('barTotal').textContent=fmt(total())}
+function openCart(show=true){document.getElementById('modalTitle').textContent='Ваш заказ';let lines=cart.length?cart.map(x=>`<div class="cart-line"><div><div class="cart-name">${x.name} × ${x.qty}</div><div class="cart-meta">${x.opts.length?'Добавки/выбор: '+x.opts.join(', '):''}</div><div class="cart-meta">${fmt(x.price)} за шт.</div></div><div class="qty"><button onclick="changeQty('${x.key}',-1)">−</button><b>${x.qty}</b><button onclick="changeQty('${x.key}',1)">+</button></div></div>`).join(''):`<div class="empty">Корзина пустая</div>`;document.getElementById('modalBody').innerHTML=`${lines}<div class="total"><span>Итого:</span><span>${fmt(total())}</span></div><div class="form"><input id="clientName" placeholder="Имя"><input id="clientPhone" placeholder="Телефон"><select id="receive" onchange="toggleReceiveFields()"><option>В заведении</option><option>Самовывоз</option><option>Доставка</option></select><input id="tableNo" placeholder="Номер столика"><textarea id="comment" rows="3" placeholder="Комментарий / адрес доставки"></textarea><button class="btn btn-wa" onclick="sendWA()" ${cart.length?'':'disabled'}>📱 Отправить заказ в WhatsApp</button><button class="btn btn-dark" onclick="cart=[];updateBar();openCart(false)">Очистить корзину</button></div><div class="notice">После нажатия откроется WhatsApp с готовым текстом заказа. Проверьте заказ перед отправкой.</div>`; if(show)showModal()}
+function sendWA(){if(!cart.length)return;let name=document.getElementById('clientName').value.trim();let tel=document.getElementById('clientPhone').value.trim();let receive=document.getElementById('receive').value;let tableNo=document.getElementById('tableNo').value.trim();let comment=document.getElementById('comment').value.trim();let extraInfo=receive==='В заведении'?`%0AНомер столика: ${tableNo||''}`:'';let text='Здравствуйте!%0A%0AХочу заказать:%0A%0A'+cart.map(x=>`• ${x.name} × ${x.qty}${x.opts.length?' ('+x.opts.join(', ')+')':''} — ${fmt(x.price*x.qty)}`).join('%0A')+`%0A%0AИтого: ${fmt(total())}%0A%0AИмя: ${name||''}%0AТелефон: ${tel||''}%0AСпособ получения: ${receive}${extraInfo}%0AКомментарий/адрес: ${comment||''}`;window.open(`https://wa.me/${phone}?text=${text}`,'_blank')}
+function toggleReceiveFields(){let r=document.getElementById('receive');let t=document.getElementById('tableNo');let c=document.getElementById('comment');if(!r||!t||!c)return;if(r.value==='В заведении'){t.style.display='block';t.placeholder='Номер столика';c.placeholder='Комментарий к заказу';}else if(r.value==='Доставка'){t.style.display='none';c.placeholder='Адрес доставки и комментарий';}else{t.style.display='none';c.placeholder='Комментарий к самовывозу';}}
+function showModal(){document.getElementById('modal').classList.add('show');setTimeout(toggleReceiveFields,0)}function closeModal(){document.getElementById('modal').classList.remove('show')}function backdropClose(e){if(e.target.id==='modal')closeModal()}
+render();
+</script>
+</body>
+</html>
